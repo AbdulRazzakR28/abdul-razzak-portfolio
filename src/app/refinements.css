@@ -1,0 +1,22 @@
+body{font-family:var(--font-inter),Arial,sans-serif}
+em,.facts blockquote,.counting{font-family:var(--font-serif),Georgia,serif}
+.eyebrow,.hero-side,.hero-bottom,.element small,.inspector small,.strap,.id-band,.lanyard>small,.project-toggle,.tags span,.mock-top,.achievement-top small,.placeholder small,footer{font-family:var(--font-mono),monospace}
+.hero{background:var(--paper)}
+.hero-media{inset:100px 25% 76px 28%;align-items:center;mix-blend-mode:multiply}
+.hero-media video{width:100%;height:100%;max-height:75vh;object-fit:contain;mask-image:linear-gradient(to bottom,#000 0%,#000 84%,transparent 100%);mix-blend-mode:multiply}
+.ghost{mask-image:linear-gradient(to right,#000 0%,#000 29%,transparent 39%,transparent 61%,#000 71%,#000 100%)}
+.hero-media video{height:auto;mask-image:linear-gradient(to right,transparent,#000 9%,#000 91%,transparent),linear-gradient(to bottom,transparent,#000 9%,#000 83%,transparent);mask-composite:intersect}
+.hero h1{font-size:clamp(60px,7.4vw,114px)}
+.hero-copy>p:last-of-type{font-weight:600}
+.tech-logo{display:block;width:84px;height:84px;mask-repeat:no-repeat;mask-position:center;mask-size:contain;flex-shrink:0;animation:logo-pop .35s var(--ease)}
+.concept-logo{display:grid;place-items:center;width:82px;height:82px;color:#595959}
+.concept-logo svg{width:100%;height:100%}
+.tech-logo.tiny,.concept-logo.tiny{width:12px;height:12px;display:inline-block;vertical-align:middle;margin-right:4px}
+.tags span{display:inline-flex;align-items:center;gap:3px}
+.element-icon{background:#f4f2ee}
+@keyframes logo-pop{from{transform:scale(.8);opacity:.3}to{transform:scale(1);opacity:1}}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){.lanyard{transform-origin:50% 0;animation:card-sway 5s ease-in-out infinite}.lanyard:hover{animation-play-state:paused}.id-card:not(.flipped):hover{transform:rotateY(180deg)}}
+@keyframes card-sway{0%,100%{rotate:-.6deg}50%{rotate:.6deg}}
+@media(max-width:800px){.hero-media{inset:110px 8% 48%;align-items:end}.hero-media video{height:100%;max-height:100%;width:100%;object-fit:contain}.hero-copy{width:100%}.hero h1{font-size:clamp(55px,11vw,86px);margin:15px 0}.hero .eyebrow{font-size:10px}.hero-side{top:86px}.ghost{top:20%}.hero-media .placeholder{max-height:100%}.portrait-frame{width:clamp(150px,35vw,220px)}.tech-logo,.concept-logo{width:46px;height:46px}.tech-logo.tiny,.concept-logo.tiny{width:12px;height:12px}}
+@media(max-width:420px){.hero-media{inset:115px 6% 48%}.hero h1{font-size:56px}.hero-copy .actions{margin-top:16px}.hero-copy .pill{padding:12px 15px}.hero{padding-bottom:75px}.ghost{top:23%}}
+@media(max-width:800px){.hero-media video{height:auto;max-height:100%}.hero-media{align-items:center}}

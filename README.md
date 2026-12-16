@@ -9,3 +9,7 @@ Edit src/lib/data.ts for projects, job history, skills and achievements. The pag
 The About card flips, Skills switches categories, Work opens a project detail panel, Experience and Achievements use perspective transitions, and Contact features a rotating symbol. The original résumé contains no certifications or personal GitHub URL.
 
 Self-hosted Inter Tight, Instrument Serif and JetBrains Mono licenses are in src/fonts. Simple Icons source license is in public/logos. Trademarks belong to their respective owners.
+
+## GitHub Pages
+
+Run `npm ci` and `sh scripts/pages.sh` on macOS or Linux with rsync. Commit docs/ alongside source changes and push to main. Pages serves /docs with .nojekyll.

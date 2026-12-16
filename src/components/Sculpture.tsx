@@ -63,6 +63,6 @@ export default function Sculpture({still}:{still:boolean}){
  }).catch(()=>{});return()=>{dead=true;clean()}
  },[])
  return <div ref={host} className="sculpt" role="img" aria-label={'Rotating technology spiral featuring '+stack.join(', ')+'. Drag horizontally to rotate.'}>
- {stack.map((name,i)=><span className="tool-orbit" key={name} style={{left:(25+i%2*50)+'%',top:(12+Math.floor(i/2)*19)+'%'}}><i style={{maskImage:'url(/logos/'+name.toLowerCase()+'.svg)'}}/>{name}</span>)}
+ {stack.map((name,i)=><span className="tool-orbit" key={name} style={{left:(25+i%2*50)+'%',top:(12+Math.floor(i/2)*19)+'%'}}><i style={{maskImage:'url('+(process.env.NEXT_PUBLIC_BASE_PATH || '')+'/logos/'+name.toLowerCase()+'.svg)'}}/>{name}</span>)}
  </div>
 }
